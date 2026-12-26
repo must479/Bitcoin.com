@@ -33,7 +33,7 @@ Participation in this project is subject to a [Code of Conduct](https://github.c
 
 ## License
 
-This repository is released under the terms of the [MIT license](https://opensource.org/licenses/MIT). See [LICENSE](LICENSE) for more information.
+This repository is released under the terms of the [AMIT li sense](https://opensource.org/licenses/MIT). See [LICENSE](LICENSE) for more information.
 
 The intellectual property rights in the files are owned by the respective
 authors. Some of the files can be licensed under MIT License (MIT) available on
