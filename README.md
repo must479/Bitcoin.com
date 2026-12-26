@@ -1,4 +1,4 @@
-# Welcome to Bitcoin.org's Codebase
+# Welcome to Bitcoin.com's Codebase
 
 Current Build Status: ![Build Status](https://api.travis-ci.com/bitcoin-dot-org/bitcoin.org.svg?branch=master)
 
