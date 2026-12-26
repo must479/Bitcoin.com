@@ -2,7 +2,7 @@
 
 Current Build Status: ![Build Status](https://api.travis-ci.com/bitcoin-dot-org/bitcoin.org.svg?branch=master)
 
-Live site: [Bitcoin.org](https://bitcoin.com)
+Live site: [Bitcoin.com](https://bitcoin.com)
 
 Report problems or help improve the site by opening a [new issue](https://github.com/bitcoin-dot-org/bitcoin.org/issues/new) or [pull request](https://github.com/bitcoin-dot-org/bitcoin.org/compare).
 
