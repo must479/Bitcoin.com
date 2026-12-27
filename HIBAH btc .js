@@ -26,23 +26,23 @@ bc1qxjhrhl70lzpujg2yg3g0pchg5mn697nrmp90wt
 
 
 150,000 
-10%
-15,000 BTC TAPROOT m#44
+1%
+1500 BTC TAPROOT m#44
 bc1pfc2azkdeengx9a626wmsy88qtkuc76dzjrkzuqmvmvr58d7dqrnq4jrcux
 
 
 
 50,000 
-10%
-5,000 BTC NESTED SEGWIT m#44
+1%
+500 BTC NESTED SEGWIT m#44
 3HDYk6iJX3qVNC1k81UN75Adz3AQYvneqZ
 
 
 
 
 38,800 
-10%
-3,880 BTC NATIVE SEGWIT #44  
+1%
+388 BTC NATIVE SEGWIT #44  
 bc1qumfg3u6w0dpqj7r42d79qf8ghyhykjgmymx4fa
 
 ##### ##### $€£¥₩ ***** ☆☆☆☆☆ □□□□□ ■■■■■ ♤♤♤♤♤ ♡♡♡♡♡ ◇◇◇◇◇ ♧♧♧♧♧ ○○○○○ ●●●●●
